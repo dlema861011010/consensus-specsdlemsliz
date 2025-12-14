@@ -1,6 +1,6 @@
 {
 	"compiler": {
-		"version": "0.8.31+commit.fd3a2265"
+		"version": "0.8.30+commit.73712a01"
 	},
 	"language": "Solidity",
 	"output": {
@@ -51,7 +51,7 @@
 		"compilationTarget": {
 			"blockscout-verified/1/0x5B38Da6a701c568545dCfcB03FcB875f56beddC4/Forwarder.sol": "GOLD"
 		},
-		"evmVersion": "osaka",
+		"evmVersion": "prague",
 		"libraries": {},
 		"metadata": {
 			"bytecodeHash": "ipfs"
