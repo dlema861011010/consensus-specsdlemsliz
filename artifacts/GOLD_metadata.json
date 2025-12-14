@@ -1,0 +1,76 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "destination",
+				"outputs": [
+					{
+						"internalType": "address payable",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address payable",
+						"name": "_destination",
+						"type": "address"
+					}
+				],
+				"name": "initialize",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"blockscout-verified/1/0x5B38Da6a701c568545dCfcB03FcB875f56beddC4/Forwarder.sol": "GOLD"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"blockscout-verified/1/0x5B38Da6a701c568545dCfcB03FcB875f56beddC4/Forwarder.sol": {
+			"keccak256": "0x54ea45cae38f1a4f2d03459bd0586c0d6d90e757d045b6f01748d88adc0a7ba4",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://3805dbd13d30affdcfb13b971cf208ed0d3050a6469d68e7a78ce700a452c3ef",
+				"dweb:/ipfs/QmcFLxr58JMGyrCjEE9cnYgqaiAWVQha222JC1EXiFLeot"
+			]
+		}
+	},
+	"version": 1
+}
